@@ -53,14 +53,17 @@
 </head>
 <body class="bg-sand text-slate-800 antialiased selection:bg-emerald-700 selection:text-white">
 
-  <!-- NAVBAR -->
+  <!-- ==================== NAVBAR ==================== -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-emerald-900/10 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
         <!-- Brand Logo -->
         <a href="#beranda" class="flex items-center gap-3 group">
           <div class="w-12 h-12 rounded-full bg-white p-0.5 shadow-md border-2 border-emerald-700/30 overflow-hidden flex items-center justify-center shrink-0">
-            <img src="LogoDKM.jpeg" alt="Logo DKM Masjid Al-Muhajirin" class="w-full h-full object-contain rounded-full" />
+            <img src="LogoDKM.jpeg"
+                 onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 100 100&quot;><circle cx=&quot;50&quot; cy=&quot;50&quot; r=&quot;46&quot; fill=&quot;#ffffff&quot; stroke=&quot;#065f46&quot; stroke-width=&quot;6&quot;/><path d=&quot;M26 70 V48 Q50 24 74 48 V70 Z&quot; fill=&quot;#065f46&quot;/><circle cx=&quot;50&quot; cy=&quot;22&quot; r=&quot;5&quot; fill=&quot;#d97706&quot;/><text x=&quot;50&quot; y=&quot;85&quot; font-family=&quot;Arial&quot; font-size=&quot;11&quot; font-weight=&quot;bold&quot; fill=&quot;#065f46&quot; text-anchor=&quot;middle&quot;>DKM BLOK E</text></svg>');"
+                 alt="Logo DKM Masjid Al-Muhajirin"
+                 class="w-full h-full object-contain rounded-full" />
           </div>
           <div>
             <span class="block text-lg font-extrabold text-emerald-950 tracking-tight leading-tight group-hover:text-emerald-700 transition">Masjid Al-Muhajirin</span>
@@ -84,7 +87,7 @@
             <i class="fa-solid fa-user-shield text-gold-400"></i>
             <span id="adminBtnLabel">Login Admin</span>
           </button>
-          <button type="button" id="btnMobileMenu" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100" aria-label="Menu">
+          <button type="button" id="btnMobileMenu" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 cursor-pointer" aria-label="Menu">
             <i class="fa-solid fa-bars text-xl"></i>
           </button>
         </div>
@@ -102,11 +105,14 @@
     </div>
   </header>
 
-  <!-- HERO SECTION -->
+  <!-- ==================== HERO SECTION ==================== -->
   <section id="beranda" class="relative islamic-pattern text-white overflow-hidden">
     <!-- Background Photo Overlay -->
     <div class="absolute inset-0">
-      <img src="masjid.jpeg" alt="Masjid Al-Muhajirin Telaga Murni" class="w-full h-full object-cover opacity-20" />
+      <img src="masjid.jpeg"
+           onerror="this.style.display='none'"
+           alt="Masjid Al-Muhajirin Telaga Murni"
+           class="w-full h-full object-cover opacity-20" />
       <div class="absolute inset-0 bg-gradient-to-r from-emerald-950/95 via-emerald-950/85 to-emerald-900/80"></div>
     </div>
 
@@ -143,8 +149,11 @@
 
         <!-- Hero Right Photo Card -->
         <div class="lg:col-span-5">
-          <div class="relative rounded-3xl overflow-hidden border-2 border-gold-400/40 shadow-2xl bg-emerald-950 aspect-[4/3]">
-            <img src="masjid.jpeg" alt="Gedung Utama Masjid Al-Muhajirin Perum Telaga Murni Blok E" class="w-full h-full object-cover" />
+          <div class="relative rounded-3xl overflow-hidden border-2 border-gold-400/40 shadow-2xl bg-emerald-900 aspect-[4/3]">
+            <img src="masjid.jpeg"
+                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?auto=format&fit=crop&w=1000&q=80';"
+                 alt="Gedung Utama Masjid Al-Muhajirin Perum Telaga Murni Blok E"
+                 class="w-full h-full object-cover" />
             <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 via-emerald-950/20 to-transparent"></div>
 
             <div class="absolute top-4 left-4">
@@ -177,7 +186,7 @@
             <div>
               <div class="flex flex-wrap items-center gap-2">
                 <h3 class="font-bold text-emerald-950 text-base sm:text-lg">Jadwal Sholat Wilayah Cikarang Barat & Kab. Bekasi</h3>
-                <span id="prayerSourceBadge" class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-bold">Memperbarui...</span>
+                <span id="prayerSourceBadge" class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-bold">Memperbarui...</span>
               </div>
               <p id="currentDateDisplay" class="text-xs sm:text-sm text-slate-500">Memuat tanggal hari ini...</p>
             </div>
@@ -203,14 +212,20 @@
     </div>
   </section>
 
-  <!-- PROFIL & FASILITAS MASJID -->
+  <!-- ==================== PROFIL & FASILITAS MASJID ==================== -->
   <section id="profil" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-center">
       <div class="lg:col-span-5">
         <div class="relative rounded-3xl overflow-hidden shadow-xl border border-emerald-900/10 bg-white">
-          <img src="masjid.jpeg" alt="Tampak Depan Masjid Al-Muhajirin Telaga Murni Blok E" class="w-full h-80 sm:h-96 object-cover" />
+          <img src="masjid.jpeg"
+               onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?auto=format&fit=crop&w=1000&q=80';"
+               alt="Tampak Depan Masjid Al-Muhajirin Telaga Murni Blok E"
+               class="w-full h-80 sm:h-96 object-cover" />
           <div class="p-5 bg-white flex items-center gap-3.5 border-t border-slate-100">
-            <img src="LogoDKM.jpeg" alt="Logo DKM" class="w-12 h-12 rounded-full object-contain border border-emerald-200 p-0.5 shrink-0" />
+            <img src="LogoDKM.jpeg"
+                 onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 100 100&quot;><circle cx=&quot;50&quot; cy=&quot;50&quot; r=&quot;46&quot; fill=&quot;#ffffff&quot; stroke=&quot;#065f46&quot; stroke-width=&quot;6&quot;/><path d=&quot;M26 70 V48 Q50 24 74 48 V70 Z&quot; fill=&quot;#065f46&quot;/><circle cx=&quot;50&quot; cy=&quot;22&quot; r=&quot;5&quot; fill=&quot;#d97706&quot;/></svg>');"
+                 alt="Logo DKM"
+                 class="w-12 h-12 rounded-full object-contain border border-emerald-200 p-0.5 shrink-0" />
             <div>
               <p class="font-bold text-emerald-950 text-sm">DKM Masjid Al-Muhajirin</p>
               <p class="text-xs text-slate-500">Gedung Ibadah 2 Lantai • Perum. Telaga Murni Blok E</p>
@@ -274,7 +289,7 @@
     </div>
   </section>
 
-  <!-- JADWAL KAJIAN RUTIN -->
+  <!-- ==================== JADWAL KAJIAN RUTIN ==================== -->
   <section id="kajian" class="py-16 bg-emerald-950 text-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
@@ -291,7 +306,7 @@
     </div>
   </section>
 
-  <!-- BERITA KEGIATAN & ARTIKEL KAJIAN -->
+  <!-- ==================== BERITA KEGIATAN & ARTIKEL KAJIAN ==================== -->
   <section id="berita" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
       <div>
@@ -322,7 +337,7 @@
     </div>
   </section>
 
-  <!-- TRANSPARANSI INFAQ & REKENING -->
+  <!-- ==================== TRANSPARANSI INFAQ & REKENING ==================== -->
   <section id="infaq" class="py-16 bg-white border-y border-slate-200/70">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto mb-12">
@@ -385,7 +400,7 @@
     </div>
   </section>
 
-  <!-- LOKASI & KONTAK -->
+  <!-- ==================== LOKASI & KONTAK ==================== -->
   <section id="lokasi" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="bg-white rounded-3xl shadow-md border border-slate-200/80 overflow-hidden grid lg:grid-cols-12">
       <div class="lg:col-span-5 p-7 sm:p-10 flex flex-col justify-between">
@@ -429,13 +444,16 @@
     </div>
   </section>
 
-  <!-- FOOTER -->
+  <!-- ==================== FOOTER ==================== -->
   <footer class="bg-emerald-950 text-emerald-100/80 border-t border-emerald-900">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-white/10">
         <div class="flex items-center gap-3.5">
           <div class="w-12 h-12 rounded-full bg-white p-0.5 overflow-hidden shrink-0">
-            <img src="LogoDKM.jpeg" alt="Logo DKM Masjid Al-Muhajirin" class="w-full h-full object-contain rounded-full" />
+            <img src="LogoDKM.jpeg"
+                 onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 100 100&quot;><circle cx=&quot;50&quot; cy=&quot;50&quot; r=&quot;46&quot; fill=&quot;#ffffff&quot; stroke=&quot;#065f46&quot; stroke-width=&quot;6&quot;/><path d=&quot;M26 70 V48 Q50 24 74 48 V70 Z&quot; fill=&quot;#065f46&quot;/><circle cx=&quot;50&quot; cy=&quot;22&quot; r=&quot;5&quot; fill=&quot;#d97706&quot;/></svg>');"
+                 alt="Logo DKM Masjid Al-Muhajirin"
+                 class="w-full h-full object-contain rounded-full" />
           </div>
           <div>
             <h3 class="text-white font-extrabold text-lg">Masjid Al-Muhajirin</h3>
@@ -453,13 +471,13 @@
       </div>
 
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-emerald-300/70">
-        <p>© 2026 DKM Masjid Al-Muhajirin Perum. Telaga Murni Blok E. Seluruh Hak Cipta Dilindungi.</p>
+        <p>&copy; 2026 DKM Masjid Al-Muhajirin Perum. Telaga Murni Blok E. Seluruh Hak Cipta Dilindungi.</p>
         <p>Kabupaten Bekasi, Jawa Barat</p>
       </div>
     </div>
   </footer>
 
-  <!-- MODAL: BACA BERITA LENGKAP -->
+  <!-- ==================== MODAL: BACA BERITA LENGKAP ==================== -->
   <div id="newsDetailModal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl">
       <div class="relative">
@@ -482,12 +500,15 @@
     </div>
   </div>
 
-  <!-- MODAL: LOGIN ADMIN -->
+  <!-- ==================== MODAL: LOGIN ADMIN ==================== -->
   <div id="adminLoginModal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-white rounded-3xl max-w-md w-full p-7 shadow-2xl border border-slate-100">
       <div class="flex items-center justify-between mb-5">
         <div class="flex items-center gap-3">
-          <img src="LogoDKM.jpeg" alt="Logo DKM" class="w-11 h-11 rounded-full object-contain border border-emerald-200 p-0.5" />
+          <img src="LogoDKM.jpeg"
+               onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 100 100&quot;><circle cx=&quot;50&quot; cy=&quot;50&quot; r=&quot;46&quot; fill=&quot;#ffffff&quot; stroke=&quot;#065f46&quot; stroke-width=&quot;6&quot;/><path d=&quot;M26 70 V48 Q50 24 74 48 V70 Z&quot; fill=&quot;#065f46&quot;/><circle cx=&quot;50&quot; cy=&quot;22&quot; r=&quot;5&quot; fill=&quot;#d97706&quot;/></svg>');"
+               alt="Logo DKM"
+               class="w-11 h-11 rounded-full object-contain border border-emerald-200 p-0.5" />
           <div>
             <h3 class="font-extrabold text-emerald-950 text-lg">Login Admin DKM</h3>
             <p class="text-xs text-slate-500">Masjid Al-Muhajirin Telaga Murni</p>
@@ -501,7 +522,7 @@
       <form id="adminLoginForm" class="space-y-4">
         <div>
           <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Username</label>
-          <input type="text" id="loginUsername" required placeholder="Masukkan username" autocomplete="username" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-700" />
+          <input type="text" id="loginUsername" required placeholder="Masukkan username (admin)" autocomplete="username" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-700" />
         </div>
         <div>
           <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Password</label>
@@ -515,14 +536,17 @@
     </div>
   </div>
 
-  <!-- MODAL: PANEL DASHBOARD ADMIN -->
+  <!-- ==================== MODAL: PANEL DASHBOARD ADMIN ==================== -->
   <div id="adminPanelModal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6">
     <div class="bg-white rounded-3xl max-w-5xl w-full max-h-[92vh] flex flex-col overflow-hidden shadow-2xl">
       <!-- Admin Header -->
       <div class="px-6 py-4 bg-emerald-950 text-white flex items-center justify-between gap-4">
         <div class="flex items-center gap-3">
           <div class="w-10 h-10 rounded-full bg-white p-0.5 overflow-hidden">
-            <img src="LogoDKM.jpeg" alt="Logo DKM" class="w-full h-full object-contain rounded-full" />
+            <img src="LogoDKM.jpeg"
+                 onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 100 100&quot;><circle cx=&quot;50&quot; cy=&quot;50&quot; r=&quot;46&quot; fill=&quot;#ffffff&quot; stroke=&quot;#065f46&quot; stroke-width=&quot;6&quot;/><path d=&quot;M26 70 V48 Q50 24 74 48 V70 Z&quot; fill=&quot;#065f46&quot;/><circle cx=&quot;50&quot; cy=&quot;22&quot; r=&quot;5&quot; fill=&quot;#d97706&quot;/></svg>');"
+                 alt="Logo DKM"
+                 class="w-full h-full object-contain rounded-full" />
           </div>
           <div>
             <h3 class="font-extrabold text-base sm:text-lg">Panel Pengelola Konten DKM</h3>
@@ -716,7 +740,22 @@
     </div>
   </div>
 
-  <!-- TOAST NOTIFICATION -->
+  <!-- ==================== MODAL KONFIRMASI HAPUS (NON-ALERT) ==================== -->
+  <div id="confirmDeleteModal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-sm w-full p-6 text-center shadow-2xl border border-slate-100">
+      <div class="w-12 h-12 rounded-2xl bg-red-100 text-red-600 flex items-center justify-center text-xl mx-auto mb-3">
+        <i class="fa-solid fa-trash-can"></i>
+      </div>
+      <h4 class="font-extrabold text-slate-900 text-base">Konfirmasi Hapus Data</h4>
+      <p id="confirmDeleteText" class="text-xs text-slate-500 mt-1 mb-5">Apakah Anda yakin ingin menghapus data ini?</p>
+      <div class="flex items-center justify-center gap-3">
+        <button type="button" id="btnCancelDelete" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold cursor-pointer">Batal</button>
+        <button type="button" id="btnConfirmDelete" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold cursor-pointer">Ya, Hapus</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
   <div id="toastNotification" class="hidden fixed bottom-5 right-5 z-50 bg-emerald-950 text-white px-5 py-3 rounded-2xl shadow-xl border border-gold-400/40 text-sm font-semibold flex items-center gap-2.5">
     <i class="fa-solid fa-circle-check text-gold-400"></i>
     <span id="toastText">Berhasil disimpan</span>
@@ -724,6 +763,8 @@
 
   <script>
     // === DEFAULT DATA ===
+    const FALLBACK_MOSQUE_PHOTO = 'https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?auto=format&fit=crop&w=1000&q=80';
+
     const DEFAULT_NEWS = [
       {
         id: 'news-1',
@@ -803,6 +844,7 @@
     let kasData = {};
     let isAdminLoggedIn = false;
     let uploadedNewsImageBase64 = '';
+    let pendingDeleteCallback = null;
     let activePrayerTimes = [
       { name: 'Imsak', time: '04:08', icon: 'fa-cloud-moon' },
       { name: 'Subuh', time: '04:18', icon: 'fa-sun' },
@@ -854,7 +896,6 @@
       const yyyy = now.getFullYear();
 
       try {
-        // Koordinat Masjid Al-Muhajirin Telaga Murni Cikarang Barat (-6.2615, 107.1145), Metode Kemenag RI (20)
         const url = `https://api.aladhan.com/v1/timings/${dd}-${mm}-${yyyy}?latitude=-6.2615&longitude=107.1145&method=20`;
         const res = await fetch(url);
         if (!res.ok) throw new Error('Gagal mengambil jadwal sholat');
@@ -994,7 +1035,10 @@
         <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition flex flex-col justify-between group">
           <div>
             <div class="relative h-52 overflow-hidden bg-emerald-950">
-              <img src="${escapeHtml(item.image || 'masjid.jpeg')}" alt="${escapeHtml(item.title)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              <img src="${escapeHtml(item.image || 'masjid.jpeg')}"
+                   onerror="this.onerror=null; this.src='${FALLBACK_MOSQUE_PHOTO}';"
+                   alt="${escapeHtml(item.title)}"
+                   class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
               <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-emerald-950/85 text-gold-400 text-xs font-bold backdrop-blur-sm">${escapeHtml(item.category)}</span>
             </div>
             <div class="p-6">
@@ -1031,7 +1075,12 @@
     window.openNewsDetailModal = function (id) {
       const item = newsList.find(n => n.id === id);
       if (!item) return;
-      document.getElementById('detailImg').src = item.image || 'masjid.jpeg';
+      const detailImg = document.getElementById('detailImg');
+      detailImg.onerror = function () {
+        this.onerror = null;
+        this.src = FALLBACK_MOSQUE_PHOTO;
+      };
+      detailImg.src = item.image || 'masjid.jpeg';
       document.getElementById('detailCategory').textContent = item.category;
       document.getElementById('detailDate').textContent = formatIndoDate(item.date);
       document.getElementById('detailAuthor').textContent = item.author;
@@ -1039,6 +1088,12 @@
       document.getElementById('detailContent').textContent = item.content;
       document.getElementById('newsDetailModal').classList.remove('hidden');
     };
+
+    function openConfirmDelete(message, onConfirm) {
+      document.getElementById('confirmDeleteText').textContent = message;
+      pendingDeleteCallback = onConfirm;
+      document.getElementById('confirmDeleteModal').classList.remove('hidden');
+    }
 
     function openLoginOrAdmin() {
       if (isAdminLoggedIn) {
@@ -1118,12 +1173,13 @@
     };
 
     window.deleteKajianItem = function (id) {
-      if (!confirm('Hapus jadwal kajian ini?')) return;
-      kajianList = kajianList.filter(k => k.id !== id);
-      persistData();
-      renderKajianGrid();
-      renderAdminKajianList();
-      showToast('Jadwal kajian berhasil dihapus.');
+      openConfirmDelete('Hapus jadwal kajian rutin ini dari daftar?', () => {
+        kajianList = kajianList.filter(k => k.id !== id);
+        persistData();
+        renderKajianGrid();
+        renderAdminKajianList();
+        showToast('Jadwal kajian berhasil dihapus.');
+      });
     };
 
     function resetKajianForm() {
@@ -1172,12 +1228,13 @@
     };
 
     window.deleteNewsArticle = function (id) {
-      if (!confirm('Hapus berita kegiatan ini?')) return;
-      newsList = newsList.filter(n => n.id !== id);
-      persistData();
-      renderNewsGrid();
-      renderAdminNewsList();
-      showToast('Berita berhasil dihapus.');
+      openConfirmDelete('Hapus berita kegiatan ini dari portal masjid?', () => {
+        newsList = newsList.filter(n => n.id !== id);
+        persistData();
+        renderNewsGrid();
+        renderAdminNewsList();
+        showToast('Berita berhasil dihapus.');
+      });
     };
 
     function resetNewsForm() {
@@ -1200,11 +1257,11 @@
     function escapeHtml(str) {
       if (!str) return '';
       return String(str)
-        .replace(/&/g, '&')
-        .replace(/</g, '<')
-        .replace(/>/g, '>')
-        .replace(/"/g, '"')
-        .replace(/'/g, ''');
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
     }
 
     // === EVENT LISTENERS & INIT ===
@@ -1229,18 +1286,36 @@
       document.getElementById('newsSearchInput').addEventListener('input', renderNewsGrid);
       document.getElementById('newsCategoryFilter').addEventListener('change', renderNewsGrid);
 
-      // Copy Rekening
+      // Copy Rekening (menggunakan fallback execCommand agar kompatibel di iFrame)
       document.getElementById('btnCopyRek').addEventListener('click', () => {
         const rek = document.getElementById('rekNumberText').textContent.replace(/\s+/g, '');
-        if (navigator.clipboard) {
-          navigator.clipboard.writeText(rek);
-        }
+        const temp = document.createElement('textarea');
+        temp.value = rek;
+        document.body.appendChild(temp);
+        temp.select();
+        try {
+          document.execCommand('copy');
+        } catch (err) {}
+        document.body.removeChild(temp);
         showToast('Nomor rekening berhasil disalin!');
       });
 
       // Modal News Detail
       document.getElementById('btnCloseNewsDetail').addEventListener('click', () => {
         document.getElementById('newsDetailModal').classList.add('hidden');
+      });
+
+      // Modal Confirm Delete
+      document.getElementById('btnCancelDelete').addEventListener('click', () => {
+        document.getElementById('confirmDeleteModal').classList.add('hidden');
+        pendingDeleteCallback = null;
+      });
+      document.getElementById('btnConfirmDelete').addEventListener('click', () => {
+        if (typeof pendingDeleteCallback === 'function') {
+          pendingDeleteCallback();
+        }
+        document.getElementById('confirmDeleteModal').classList.add('hidden');
+        pendingDeleteCallback = null;
       });
 
       // Modal Login Admin
