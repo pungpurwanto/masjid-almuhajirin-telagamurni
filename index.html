@@ -74,4 +74,1100 @@
           <a href="#profil" class="hover:text-emerald-800 transition">Profil & Fasilitas</a>
           <a href="#kajian" class="hover:text-emerald-800 transition">Jadwal Kajian</a>
           <a href="#berita" class="hover:text-emerald-800 transition">Berita & Kegiatan</a>
-          <a href="#infaq" class="hover:text-emerald-800 transition">Transparansi In
+          <a href="#infaq" class="hover:text-emerald-800 transition">Transparansi Infaq</a>
+          <a href="#lokasi" class="hover:text-emerald-800 transition">Lokasi</a>
+        </nav>
+
+        <!-- Admin & Mobile Controls -->
+        <div class="flex items-center gap-3">
+          <button id="btnOpenAdmin" onclick="handleAdminButtonClick()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white text-sm font-semibold shadow-sm transition">
+            <i class="fa-solid fa-user-shield text-gold-400"></i>
+            <span id="adminBtnLabel">Login Admin</span>
+          </button>
+          <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100" aria-label="Menu">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 py-4 space-y-2 shadow-lg">
+      <a href="#beranda" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">Beranda</a>
+      <a href="#profil" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">Profil & Fasilitas</a>
+      <a href="#kajian" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">Jadwal Kajian</a>
+      <a href="#berita" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">Berita & Kegiatan</a>
+      <a href="#infaq" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">Transparansi Infaq</a>
+      <a href="#lokasi" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">Lokasi</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="beranda" class="relative islamic-pattern text-white overflow-hidden">
+    <!-- Background Photo Overlay -->
+    <div class="absolute inset-0">
+      <img src="masjid.jpeg" alt="Masjid Al-Muhajirin Telaga Murni" class="w-full h-full object-cover opacity-20" />
+      <div class="absolute inset-0 bg-gradient-to-r from-emerald-950/95 via-emerald-950/85 to-emerald-900/80"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <!-- Hero Left Text -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-gold-400/30 text-gold-400 text-xs font-semibold tracking-wide">
+            <i class="fa-solid fa-moon"></i>
+            <span>Portal Informasi Resmi DKM Masjid Al-Muhajirin</span>
+          </div>
+
+          <p class="font-arabic text-2xl sm:text-3xl text-gold-400 leading-relaxed">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</p>
+
+          <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+            Memakmurkan Masjid, <span class="text-gold-400">Membangun Ukhuwah</span> Warga Telaga Murni
+          </h1>
+
+          <p class="text-emerald-100/90 text-base sm:text-lg max-w-2xl leading-relaxed">
+            Pusat peribadatan, kajian ilmu syar'i, pendidikan Al-Qur'an, dan pelayanan sosial kemasyarakatan warga <strong class="text-white">Perumahan Telaga Murni Blok E, Desa Telagamurni, Kec. Cikarang Barat, Kabupaten Bekasi</strong>.
+          </p>
+
+          <div class="flex flex-wrap gap-3.5 pt-2">
+            <a href="#kajian" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gold-500 hover:bg-gold-600 text-white font-bold shadow-lg shadow-amber-950/30 transition">
+              <i class="fa-solid fa-calendar-days"></i>
+              <span>Jadwal Kajian Pekan Ini</span>
+            </a>
+            <a href="#infaq" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold backdrop-blur-sm transition">
+              <i class="fa-solid fa-hand-holding-heart text-gold-400"></i>
+              <span>Salurkan Infaq & Shodaqoh</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Right Photo Card -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl overflow-hidden border-2 border-gold-400/40 shadow-2xl bg-emerald-950 aspect-[4/3]">
+            <img src="masjid.jpeg" alt="Gedung Utama Masjid Al-Muhajirin Perum Telaga Murni Blok E" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 via-emerald-950/20 to-transparent"></div>
+
+            <div class="absolute top-4 left-4">
+              <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-950/85 border border-gold-400/40 text-gold-400 text-xs font-bold backdrop-blur-md">
+                <i class="fa-solid fa-mosque"></i>
+                <span>Masjid Jami' Blok E</span>
+              </span>
+            </div>
+
+            <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-3">
+              <div>
+                <h2 class="text-xl font-extrabold text-white leading-snug">Masjid Al-Muhajirin</h2>
+                <p class="text-xs text-emerald-100/90">Perum. Telaga Murni Blok E, Cikarang Barat, Kab. Bekasi</p>
+              </div>
+              <a href="#lokasi" title="Lihat Lokasi Masjid" class="w-11 h-11 rounded-2xl bg-gold-400 hover:bg-gold-500 text-emerald-950 flex items-center justify-center shadow-lg transition shrink-0">
+                <i class="fa-solid fa-location-dot text-lg"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- REAL-TIME PRAYER TIMES BAR -->
+      <div class="mt-12 bg-white text-slate-800 rounded-2xl shadow-xl border border-emerald-900/10 p-5 sm:p-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 mb-5 border-b border-slate-100">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-xl bg-emerald-900 text-gold-400 flex items-center justify-center text-lg shrink-0">
+              <i class="fa-solid fa-clock"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-emerald-950 text-base sm:text-lg">Jadwal Sholat Wilayah Cikarang Barat & Sekitarnya</h3>
+              <p id="currentDateDisplay" class="text-xs sm:text-sm text-slate-500">Memuat tanggal hari ini...</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3 bg-emerald-50 border border-emerald-200/70 px-4 py-2.5 rounded-xl">
+            <div class="text-right">
+              <span class="block text-[11px] uppercase tracking-wider font-bold text-emerald-700" id="nextPrayerLabel">Menuju Waktu Sholat</span>
+              <span class="block text-sm sm:text-base font-extrabold text-emerald-950 font-mono" id="countdownDisplay">--:--:--</span>
+            </div>
+            <div class="h-8 w-px bg-emerald-200"></div>
+            <div class="text-right">
+              <span class="block text-[11px] uppercase tracking-wider font-semibold text-slate-500">Jam Lokal</span>
+              <span class="block text-sm sm:text-base font-bold text-slate-800 font-mono" id="liveClockDisplay">--:--:--</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="prayerCardsGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFIL & FASILITAS MASJID -->
+  <section id="profil" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-5">
+        <div class="relative rounded-3xl overflow-hidden shadow-xl border border-emerald-900/10 bg-white">
+          <img src="masjid.jpeg" alt="Tampak Depan Masjid Al-Muhajirin Telaga Murni Blok E" class="w-full h-80 sm:h-96 object-cover" />
+          <div class="p-5 bg-white flex items-center gap-3.5 border-t border-slate-100">
+            <img src="LogoDKM.jpeg" alt="Logo DKM" class="w-12 h-12 rounded-full object-contain border border-emerald-200 p-0.5 shrink-0" />
+            <div>
+              <p class="font-bold text-emerald-950 text-sm">DKM Masjid Al-Muhajirin</p>
+              <p class="text-xs text-slate-500">Gedung Ibadah 2 Lantai • Perum. Telaga Murni Blok E</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 space-y-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Tentang Masjid Kami</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-emerald-950 mt-1">Rumah Ibadah & Pusat Pembinaan Umat di Telaga Murni Blok E</h2>
+        </div>
+
+        <p class="text-slate-600 leading-relaxed">
+          Masjid Al-Muhajirin berdiri sebagai pusat kegiatan ibadah dan ukhuwah Islamiyah bagi warga Perumahan Telaga Murni Blok E, Cikarang Barat. Dengan bangunan dua lantai yang nyaman dan asri, DKM Masjid Al-Muhajirin berkomitmen menyelenggarakan layanan ibadah wajib, kajian keislaman rutin, Taman Pendidikan Al-Qur'an (TPQ), serta pengelolaan zakat, infaq, dan shodaqoh secara amanah dan transparan.
+        </p>
+
+        <div class="grid sm:grid-cols-2 gap-4 pt-2">
+          <div class="p-4 rounded-2xl bg-white border border-slate-200/80 shadow-sm flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-building"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-sm">Ruang Sholat 2 Lantai</h4>
+              <p class="text-xs text-slate-500 mt-1">Kapasitas luas dengan sirkulasi udara sejuk, karpet bersih, dan area terpisah untuk jamaah akhwat.</p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-white border border-slate-200/80 shadow-sm flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-book-quran"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-sm">TPQ & Tahsin Al-Qur'an</h4>
+              <p class="text-xs text-slate-500 mt-1">Pembinaan baca tulis Al-Qur'an bagi anak-anak serta kelas tahsin rutin bagi jamaah dewasa.</p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-white border border-slate-200/80 shadow-sm flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-faucet-drip"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-sm">Area Wudhu & Parkir Tertata</h4>
+              <p class="text-xs text-slate-500 mt-1">Tempat wudhu bersih terpisah putra/putri serta halaman parkir kendaraan roda dua dan empat.</p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-white border border-slate-200/80 shadow-sm flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-hand-holding-medical"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-sm">Layanan Sosial & Ambulans Warga</h4>
+              <p class="text-xs text-slate-500 mt-1">Penyaluran santunan yatim/dhuafa, pengurusan jenazah, dan sinergi sosial lingkungan Blok E.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JADWAL KAJIAN RUTIN -->
+  <section id="kajian" class="py-16 bg-emerald-950 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-400">Majelis Ilmu</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Jadwal Kajian Rutin Pekanan</h2>
+          <p class="text-emerald-200/80 text-sm mt-1">Terbuka untuk seluruh jamaah Masjid Al-Muhajirin & warga Perum. Telaga Murni.</p>
+        </div>
+      </div>
+
+      <div id="kajianGrid" class="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- BERITA KEGIATAN & ARTIKEL KAJIAN -->
+  <section id="berita" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Kabar & Dokumentasi</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-emerald-950 mt-1">Berita Kegiatan & Ringkasan Kajian</h2>
+        <p class="text-slate-600 text-sm mt-1">Informasi terbaru kegiatan DKM, bakti sosial, PHBI, dan dokumentasi kajian Masjid Al-Muhajirin.</p>
+      </div>
+
+      <!-- Filter & Search -->
+      <div class="flex flex-col sm:flex-row gap-3">
+        <div class="relative">
+          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+          <input type="text" id="newsSearchInput" oninput="renderNewsGrid()" placeholder="Cari berita atau kajian..." class="pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600 w-full sm:w-64" />
+        </div>
+        <select id="newsCategoryFilter" onchange="renderNewsGrid()" class="px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-sm font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-600">
+          <option value="Semua">Semua Kategori</option>
+          <option value="Kajian Rutin">Kajian Rutin</option>
+          <option value="Kegiatan Sosial">Kegiatan Sosial</option>
+          <option value="PHBI & Ramadhan">PHBI & Ramadhan</option>
+          <option value="Pengumuman DKM">Pengumuman DKM</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- News Cards Container -->
+    <div id="newsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+      <!-- Populated by JS -->
+    </div>
+  </section>
+
+  <!-- TRANSPARANSI INFAQ & REKENING -->
+  <section id="infaq" class="py-16 bg-white border-y border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Amanah & Transparan</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-emerald-950 mt-1">Laporan Kas & Layanan Infaq Masjid</h2>
+        <p class="text-slate-600 text-sm mt-2">Salurkan infaq terbaik Anda untuk operasional kemakmuran masjid, kegiatan dakwah, dan santunan sosial warga.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Saldo Cards -->
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5">
+          <div class="p-6 rounded-3xl bg-emerald-900 text-white flex flex-col justify-between shadow-lg">
+            <div>
+              <div class="w-11 h-11 rounded-2xl bg-white/10 text-gold-400 flex items-center justify-center text-lg mb-4">
+                <i class="fa-solid fa-wallet"></i>
+              </div>
+              <p class="text-emerald-200 text-xs font-semibold uppercase tracking-wider">Saldo Kas Operasional Masjid</p>
+              <h3 id="displayKasOperasional" class="text-2xl sm:text-3xl font-extrabold mt-2 text-white">Rp 28.450.000</h3>
+            </div>
+            <p class="text-xs text-emerald-200/80 mt-6 pt-4 border-t border-white/10">Digunakan untuk listrik, air, kebersihan, honor khotib/penceramah, dan pemeliharaan harian.</p>
+          </div>
+
+          <div class="p-6 rounded-3xl bg-sand border border-amber-200 flex flex-col justify-between shadow-sm">
+            <div>
+              <div class="w-11 h-11 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-lg mb-4">
+                <i class="fa-solid fa-hand-holding-dollar"></i>
+              </div>
+              <p class="text-slate-500 text-xs font-semibold uppercase tracking-wider">Saldo Kas Sosial & Yatim</p>
+              <h3 id="displayKasSosial" class="text-2xl sm:text-3xl font-extrabold mt-2 text-emerald-950">Rp 14.750.000</h3>
+            </div>
+            <p id="displayKasUpdateNote" class="text-xs text-slate-500 mt-6 pt-4 border-t border-amber-200/70">Diperbarui oleh Bendahara DKM Masjid Al-Muhajirin.</p>
+          </div>
+        </div>
+
+        <!-- Rekening Transfer -->
+        <div class="lg:col-span-5 p-6 sm:p-8 rounded-3xl bg-emerald-50/70 border border-emerald-200 flex flex-col justify-between">
+          <div>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-900 text-white text-xs font-bold">
+              <i class="fa-solid fa-building-columns text-gold-400"></i> Transfer Bank Syariah
+            </span>
+            <h3 class="text-xl font-extrabold text-emerald-950 mt-3">Bank Syariah Indonesia (BSI)</h3>
+            <p class="text-xs text-slate-600 mt-1">a.n. <strong class="text-slate-900">DKM Masjid Al-Muhajirin Telaga Murni</strong></p>
+
+            <div class="mt-4 p-4 rounded-2xl bg-white border border-emerald-200 flex items-center justify-between gap-3">
+              <div>
+                <span class="block text-[11px] text-slate-400 font-semibold uppercase">Nomor Rekening</span>
+                <span id="rekNumberText" class="text-lg sm:text-xl font-extrabold font-mono text-emerald-950 tracking-wider">7189 4520 11</span>
+              </div>
+              <button onclick="copyRekening()" class="px-4 py-2 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white text-xs font-bold transition shrink-0">
+                <i class="fa-regular fa-copy mr-1"></i> Salin
+              </button>
+            </div>
+          </div>
+
+          <p class="text-xs text-slate-500 mt-5 leading-relaxed">
+            Mohon tambahkan kode unik atau konfirmasi ke Sekretariat DKM apabila infaq ditujukan khusus untuk program Santunan Yatim atau Pembangunan.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOKASI & KONTAK -->
+  <section id="lokasi" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-white rounded-3xl shadow-md border border-slate-200/80 overflow-hidden grid lg:grid-cols-12">
+      <div class="lg:col-span-5 p-7 sm:p-10 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Kunjungi Kami</span>
+          <h2 class="text-2xl font-extrabold text-emerald-950 mt-1">Alamat & Sekretariat DKM</h2>
+
+          <ul class="mt-6 space-y-4 text-sm text-slate-600">
+            <li class="flex items-start gap-3.5">
+              <i class="fa-solid fa-location-dot text-emerald-700 mt-1 text-base"></i>
+              <span><strong class="text-slate-900 block">Alamat Masjid:</strong>Perumahan Telaga Murni Blok E, Desa Telagamurni, Kec. Cikarang Barat, Kabupaten Bekasi, Jawa Barat 17530.</span>
+            </li>
+            <li class="flex items-start gap-3.5">
+              <i class="fa-solid fa-clock text-emerald-700 mt-1 text-base"></i>
+              <span><strong class="text-slate-900 block">Jam Operasional:</strong>Buka setiap hari 04.00 – 22.00 WIB (Sholat Berjamaah 5 Waktu, Kajian Rutin, dan Layanan Jamaah).</span>
+            </li>
+            <li class="flex items-start gap-3.5">
+              <i class="fa-solid fa-phone text-emerald-700 mt-1 text-base"></i>
+              <span><strong class="text-slate-900 block">Sekretariat DKM:</strong>Kantor Sekretariat Lantai 1 Masjid Al-Muhajirin Blok E.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-slate-100">
+          <a href="https://maps.google.com/?q=Masjid+Al+Muhajirin+Telaga+Murni+Blok+E+Cikarang+Barat" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 w-full px-5 py-3 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white font-bold text-sm transition">
+            <i class="fa-solid fa-diamond-turn-right text-gold-400"></i>
+            <span>Buka Petunjuk Arah di Google Maps</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 min-h-[320px] bg-slate-100">
+        <iframe
+          title="Peta Lokasi Masjid Al-Muhajirin Perum Telaga Murni Blok E"
+          src="https://www.google.com/maps?q=Perum+Telaga+Murni+Blok+E+Cikarang+Barat+Bekasi&output=embed"
+          class="w-full h-full min-h-[320px] border-0"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-emerald-950 text-emerald-100/80 border-t border-emerald-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-white/10">
+        <div class="flex items-center gap-3.5">
+          <div class="w-12 h-12 rounded-full bg-white p-0.5 overflow-hidden shrink-0">
+            <img src="LogoDKM.jpeg" alt="Logo DKM Masjid Al-Muhajirin" class="w-full h-full object-contain rounded-full" />
+          </div>
+          <div>
+            <h3 class="text-white font-extrabold text-lg">Masjid Al-Muhajirin</h3>
+            <p class="text-xs text-emerald-300/80">Dewan Kemakmuran Masjid (DKM) • Perum. Telaga Murni Blok E, Cikarang Barat</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-5 text-xs font-semibold">
+          <a href="#beranda" class="hover:text-gold-400 transition">Beranda</a>
+          <a href="#profil" class="hover:text-gold-400 transition">Profil</a>
+          <a href="#kajian" class="hover:text-gold-400 transition">Jadwal Kajian</a>
+          <a href="#berita" class="hover:text-gold-400 transition">Berita</a>
+          <a href="#infaq" class="hover:text-gold-400 transition">Infaq</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-emerald-300/70">
+        <p>© 2026 DKM Masjid Al-Muhajirin Perum. Telaga Murni Blok E. Seluruh Hak Cipta Dilindungi.</p>
+        <p>Kabupaten Bekasi, Jawa Barat</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: BACA BERITA LENGKAP -->
+  <div id="newsDetailModal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl">
+      <div class="relative">
+        <img id="detailImg" src="" alt="Foto Kegiatan" class="w-full h-64 sm:h-72 object-cover" />
+        <button onclick="closeNewsDetailModal()" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-slate-950/70 hover:bg-slate-950 text-white flex items-center justify-center transition">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <span id="detailCategory" class="absolute bottom-4 left-4 px-3.5 py-1 rounded-full bg-emerald-900 text-gold-400 text-xs font-bold shadow"></span>
+      </div>
+
+      <div class="p-6 sm:p-8">
+        <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 font-medium mb-3">
+          <span><i class="fa-regular fa-calendar mr-1.5 text-emerald-700"></i><span id="detailDate"></span></span>
+          <span><i class="fa-regular fa-user mr-1.5 text-emerald-700"></i>Diterbitkan oleh: <strong id="detailAuthor" class="text-slate-700"></strong></span>
+        </div>
+
+        <h3 id="detailTitle" class="text-xl sm:text-2xl font-extrabold text-emerald-950 leading-snug mb-4"></h3>
+        <div id="detailContent" class="text-slate-600 text-sm sm:text-base leading-relaxed space-y-4 whitespace-pre-line"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: LOGIN ADMIN -->
+  <div id="adminLoginModal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-7 shadow-2xl border border-slate-100">
+      <div class="flex items-center justify-between mb-5">
+        <div class="flex items-center gap-3">
+          <img src="LogoDKM.jpeg" alt="Logo DKM" class="w-11 h-11 rounded-full object-contain border border-emerald-200 p-0.5" />
+          <div>
+            <h3 class="font-extrabold text-emerald-950 text-lg">Login Admin DKM</h3>
+            <p class="text-xs text-slate-500">Masjid Al-Muhajirin Telaga Murni</p>
+          </div>
+        </div>
+        <button onclick="closeLoginModal()" class="w-9 h-9 rounded-full hover:bg-slate-100 text-slate-500 flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <form onsubmit="submitAdminLogin(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Username</label>
+          <input type="text" id="loginUsername" required placeholder="Masukkan username" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-700" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Password</label>
+          <input type="password" id="loginPassword" required placeholder="Masukkan password" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-700" />
+        </div>
+        <p id="loginErrorMsg" class="hidden text-xs font-semibold text-red-600 bg-red-50 px-3 py-2 rounded-lg"></p>
+        <button type="submit" class="w-full py-3 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white font-bold text-sm shadow transition">
+          Masuk ke Panel Admin
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: PANEL DASHBOARD ADMIN -->
+  <div id="adminPanelModal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6">
+    <div class="bg-white rounded-3xl max-w-5xl w-full max-h-[92vh] flex flex-col overflow-hidden shadow-2xl">
+      <!-- Admin Header -->
+      <div class="px-6 py-4 bg-emerald-950 text-white flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-white p-0.5 overflow-hidden">
+            <img src="LogoDKM.jpeg" alt="Logo DKM" class="w-full h-full object-contain rounded-full" />
+          </div>
+          <div>
+            <h3 class="font-extrabold text-base sm:text-lg">Panel Pengelola Konten DKM</h3>
+            <p class="text-xs text-emerald-300">Masjid Al-Muhajirin Perum. Telaga Murni Blok E</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <button onclick="logoutAdmin()" class="px-3.5 py-2 rounded-xl bg-red-600/90 hover:bg-red-600 text-white text-xs font-bold transition">
+            <i class="fa-solid fa-right-from-bracket mr-1"></i> Keluar
+          </button>
+          <button onclick="closeAdminPanel()" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Admin Tabs -->
+      <div class="px-6 pt-3 bg-slate-50 border-b border-slate-200 flex gap-2 overflow-x-auto">
+        <button onclick="switchAdminTab('berita')" id="tabBtnBerita" class="px-4 py-2.5 text-xs sm:text-sm font-bold border-b-2 border-emerald-800 text-emerald-900 whitespace-nowrap">
+          <i class="fa-solid fa-newspaper mr-1.5"></i>Kelola Berita & Kegiatan
+        </button>
+        <button onclick="switchAdminTab('kajian')" id="tabBtnKajian" class="px-4 py-2.5 text-xs sm:text-sm font-bold border-b-2 border-transparent text-slate-500 hover:text-slate-800 whitespace-nowrap">
+          <i class="fa-solid fa-calendar-check mr-1.5"></i>Jadwal Kajian Rutin
+        </button>
+        <button onclick="switchAdminTab('kas')" id="tabBtnKas" class="px-4 py-2.5 text-xs sm:text-sm font-bold border-b-2 border-transparent text-slate-500 hover:text-slate-800 whitespace-nowrap">
+          <i class="fa-solid fa-coins mr-1.5"></i>Update Laporan Kas
+        </button>
+      </div>
+
+      <!-- Admin Body -->
+      <div class="p-6 overflow-y-auto space-y-6 flex-1">
+        <!-- TAB 1: BERITA & KEGIATAN -->
+        <div id="adminTabBerita" class="space-y-6">
+          <form id="newsForm" onsubmit="saveNewsArticle(event)" class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-4">
+            <div class="flex items-center justify-between">
+              <h4 id="newsFormHeading" class="font-extrabold text-emerald-950 text-base">Tambah Berita / Dokumentasi Kajian Baru</h4>
+              <button type="button" id="btnCancelEditNews" onclick="resetNewsForm()" class="hidden text-xs font-bold text-slate-500 hover:text-slate-800">Batal Edit</button>
+            </div>
+
+            <input type="hidden" id="editNewsId" />
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Judul Berita / Kajian *</label>
+                <input type="text" id="newsTitleInput" required placeholder="Contoh: Kajian Ahad Pagi Ba'da Subuh..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Kategori *</label>
+                <select id="newsCategoryInput" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm bg-white">
+                  <option value="Kajian Rutin">Kajian Rutin</option>
+                  <option value="Kegiatan Sosial">Kegiatan Sosial</option>
+                  <option value="PHBI & Ramadhan">PHBI & Ramadhan</option>
+                  <option value="Pengumuman DKM">Pengumuman DKM</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Tanggal Terbit *</label>
+                <input type="date" id="newsDateInput" required class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Penerbit / Penulis *</label>
+                <input type="text" id="newsAuthorInput" required placeholder="Contoh: Seksi Dakwah DKM / Humas" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Unggah Foto Kegiatan (Dari Perangkat)</label>
+                <input type="file" id="newsImageFileInput" accept="image/*" onchange="handleNewsImageUpload(event)" class="w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-emerald-900 file:text-white hover:file:bg-emerald-800" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Atau Link URL Foto</label>
+                <input type="text" id="newsImageUrlInput" placeholder="masjid.jpeg atau https://..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Isi Berita / Ringkasan Kajian *</label>
+              <textarea id="newsContentInput" rows="4" required placeholder="Tuliskan detail kegiatan, pemateri, waktu pelaksanaan, dan informasi untuk jamaah..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm"></textarea>
+            </div>
+
+            <button type="submit" class="px-5 py-2.5 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white text-sm font-bold shadow transition">
+              <i class="fa-solid fa-floppy-disk mr-1.5"></i> Simpan & Publikasikan Berita
+            </button>
+          </form>
+
+          <div>
+            <h4 class="font-extrabold text-slate-800 text-sm mb-3">Daftar Berita Terpublikasi</h4>
+            <div id="adminNewsList" class="space-y-2.5">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: JADWAL KAJIAN -->
+        <div id="adminTabKajian" class="hidden space-y-5">
+          <div id="adminKajianEditor" class="grid sm:grid-cols-2 gap-4">
+            <!-- Populated by JS -->
+          </div>
+          <button onclick="saveKajianSchedule()" class="px-5 py-2.5 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white text-sm font-bold shadow transition">
+            <i class="fa-solid fa-check mr-1.5"></i> Simpan Perubahan Jadwal Kajian
+          </button>
+        </div>
+
+        <!-- TAB 3: UPDATE KAS -->
+        <div id="adminTabKas" class="hidden space-y-4 max-w-lg">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Saldo Kas Operasional Masjid (Contoh: Rp 28.450.000)</label>
+            <input type="text" id="inputKasOperasional" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm font-bold" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Saldo Kas Sosial & Yatim (Contoh: Rp 14.750.000)</label>
+            <input type="text" id="inputKasSosial" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm font-bold" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Catatan Pembaruan</label>
+            <input type="text" id="inputKasNote" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm" />
+          </div>
+          <button onclick="saveKasData()" class="px-5 py-2.5 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white text-sm font-bold shadow transition">
+            <i class="fa-solid fa-floppy-disk mr-1.5"></i> Perbarui Laporan Kas
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toastNotification" class="hidden fixed bottom-5 right-5 z-50 bg-emerald-950 text-white px-5 py-3 rounded-2xl shadow-xl border border-gold-400/40 text-sm font-semibold flex items-center gap-2.5">
+    <i class="fa-solid fa-circle-check text-gold-400"></i>
+    <span id="toastText">Berhasil disimpan</span>
+  </div>
+
+  <script>
+    // === DEFAULT DATA ===
+    const DEFAULT_NEWS = [
+      {
+        id: 'news-1',
+        title: "Kajian Ahad Pagi Ba'da Subuh: Menjaga Istiqomah & Keberkahan Keluarga",
+        category: 'Kajian Rutin',
+        date: '2026-12-06',
+        author: 'Seksi Dakwah & Pendidikan DKM',
+        image: 'masjid.jpeg',
+        content:
+          "Alhamdulillah, kajian rutin Ahad pagi ba'da sholat Subuh berjamaah di ruang utama Masjid Al-Muhajirin Perum. Telaga Murni Blok E berlangsung khidmat dan dihadiri puluhan jamaah bapak-bapak serta ibu-ibu.\n\nDalam tausiyahnya, pemateri mengingatkan pentingnya menjadikan masjid sebagai pusat pembinaan akhlak keluarga serta menjaga sholat berjamaah di awal waktu. Kegiatan ditutup dengan ramah tamah dan sarapan bersama di serambi masjid."
+      },
+      {
+        id: 'news-2',
+        title: 'Penyaluran Santunan Anak Yatim & Dhuafa Lingkungan Telaga Murni Blok E',
+        category: 'Kegiatan Sosial',
+        date: '2026-11-29',
+        author: 'Bidang Sosial & ZIS DKM',
+        image: 'masjid.jpeg',
+        content:
+          "DKM Masjid Al-Muhajirin bersama pengurus RT/RW lingkungan Perum. Telaga Murni Blok E telah menyalurkan paket santunan pendidikan dan sembako kepada anak-anak yatim serta warga dhuafa di sekitar wilayah masjid.\n\nJazakumullahu khairan katsiran kepada seluruh para donatur dan jamaah yang telah menitipkan infaq terbaiknya melalui kotak amal maupun rekening resmi DKM Masjid Al-Muhajirin."
+      },
+      {
+        id: 'news-3',
+        title: 'Kerja Bakti Pembersihan Karpet, Tempat Wudhu & Taman Masjid',
+        category: 'Pengumuman DKM',
+        date: '2026-11-22',
+        author: 'Sekretariat DKM Al-Muhajirin',
+        image: 'masjid.jpeg',
+        content:
+          "Dalam rangka menjaga kenyamanan dan kesucian rumah ibadah, pengurus DKM bersama remaja masjid dan warga Blok E melaksanakan kegiatan bersih-bersih menyeluruh meliputi pencucian karpet ruang utama lantai 1 dan 2, pembersihan area wudhu, serta penataan taman halaman masjid.\n\nSemoga lingkungan masjid yang bersih dan asri semakin menambah kekhusyukan jamaah dalam beribadah."
+      }
+    ];
+
+    const DEFAULT_KAJIAN = [
+      {
+        hari: 'Sabtu Malam (Malam Ahad)',
+        waktu: "Ba'da Maghrib – Isya",
+        tema: 'Kajian Tafsir Al-Qur’an & Hadits Arbain',
+        pemateri: 'Ustadz H. Ahmad Fauzi, Lc.'
+      },
+      {
+        hari: 'Ahad Pagi',
+        waktu: "Ba'da Subuh – Syuruq",
+        tema: 'Kajian Fiqih Ibadah & Tazkiyatun Nafs',
+        pemateri: 'Ustadz Dr. Muhammad Ridwan, M.A.'
+      },
+      {
+        hari: 'Rabu Pagi (Khusus Muslimah)',
+        waktu: '09.00 – 11.00 WIB',
+        tema: 'Majelis Taklim Muslimah & Tahsin Al-Qur’an',
+        pemateri: 'Ustadzah Hj. Siti Aminah, S.Pd.I.'
+      },
+      {
+        hari: 'Jumat Malam',
+        waktu: "Ba'da Isya – 21.00 WIB",
+        tema: 'Belajar Tajwid & Tahsin Bersama Jamaah',
+        pemateri: 'Tim Pengajar TPQ Al-Muhajirin'
+      }
+    ];
+
+    const DEFAULT_KAS = {
+      operasional: 'Rp 28.450.000',
+      sosial: 'Rp 14.750.000',
+      note: 'Diperbarui oleh Bendahara DKM Masjid Al-Muhajirin.'
+    };
+
+    // === STATE ===
+    let newsList = [];
+    let kajianList = [];
+    let kasData = {};
+    let isAdminLoggedIn = false;
+    let uploadedNewsImageBase64 = '';
+
+    // === STORAGE INIT ===
+    function loadAllData() {
+      try {
+        const savedNews = localStorage.getItem('almuhajirin_news_v2');
+        const savedKajian = localStorage.getItem('almuhajirin_kajian_v2');
+        const savedKas = localStorage.getItem('almuhajirin_kas_v2');
+
+        newsList = savedNews ? JSON.parse(savedNews) : [...DEFAULT_NEWS];
+        kajianList = savedKajian ? JSON.parse(savedKajian) : [...DEFAULT_KAJIAN];
+        kasData = savedKas ? JSON.parse(savedKas) : { ...DEFAULT_KAS };
+      } catch (e) {
+        newsList = [...DEFAULT_NEWS];
+        kajianList = [...DEFAULT_KAJIAN];
+        kasData = { ...DEFAULT_KAS };
+      }
+    }
+
+    function persistData() {
+      localStorage.setItem('almuhajirin_news_v2', JSON.stringify(newsList));
+      localStorage.setItem('almuhajirin_kajian_v2', JSON.stringify(kajianList));
+      localStorage.setItem('almuhajirin_kas_v2', JSON.stringify(kasData));
+    }
+
+    // === PRAYER TIMES & CLOCK (CIKARANG BARAT) ===
+    const PRAYER_SCHEDULE = [
+      { name: 'Imsak', time: '04:08', icon: 'fa-cloud-moon' },
+      { name: 'Subuh', time: '04:18', icon: 'fa-sun' },
+      { name: 'Dzuhur', time: '11:54', icon: 'fa-sun' },
+      { name: 'Ashar', time: '15:19', icon: 'fa-cloud-sun' },
+      { name: 'Maghrib', time: '18:06', icon: 'fa-moon' },
+      { name: 'Isya', time: '19:21', icon: 'fa-star-and-crescent' }
+    ];
+
+    function updatePrayerClock() {
+      const now = new Date();
+      const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+      document.getElementById('currentDateDisplay').textContent = now.toLocaleDateString('id-ID', options);
+      document.getElementById('liveClockDisplay').textContent = now.toTimeString().slice(0, 8);
+
+      const currentMinutes = now.getHours() * 60 + now.getMinutes();
+      let nextPrayer = null;
+      let minDiff = Infinity;
+
+      PRAYER_SCHEDULE.forEach(p => {
+        if (p.name === 'Imsak') return;
+        const [h, m] = p.time.split(':').map(Number);
+        const pMinutes = h * 60 + m;
+        if (pMinutes > currentMinutes && pMinutes - currentMinutes < minDiff) {
+          minDiff = pMinutes - currentMinutes;
+          nextPrayer = { ...p, targetSeconds: h * 3600 + m * 60 };
+        }
+      });
+
+      const nowSeconds = now.getHours() * 3600 + now.getMinutes() * 60 + now.getSeconds();
+      let diffSeconds = 0;
+
+      if (nextPrayer) {
+        diffSeconds = nextPrayer.targetSeconds - nowSeconds;
+        document.getElementById('nextPrayerLabel').textContent = `Menuju ${nextPrayer.name}`;
+      } else {
+        const [sh, sm] = PRAYER_SCHEDULE[1].time.split(':').map(Number);
+        diffSeconds = (24 * 3600 - nowSeconds) + (sh * 3600 + sm * 60);
+        document.getElementById('nextPrayerLabel').textContent = 'Menuju Subuh';
+        nextPrayer = PRAYER_SCHEDULE[1];
+      }
+
+      const hrs = String(Math.floor(diffSeconds / 3600)).padStart(2, '0');
+      const mins = String(Math.floor((diffSeconds % 3600) / 60)).padStart(2, '0');
+      const secs = String(diffSeconds % 60).padStart(2, '0');
+      document.getElementById('countdownDisplay').textContent = `-${hrs}:${mins}:${secs}`;
+
+      const grid = document.getElementById('prayerCardsGrid');
+      grid.innerHTML = PRAYER_SCHEDULE.map(p => {
+        const isNext = nextPrayer && p.name === nextPrayer.name;
+        return `
+          <div class="p-3.5 rounded-xl border transition ${
+            isNext
+              ? 'bg-emerald-900 text-white border-emerald-800 shadow-md'
+              : 'bg-sand/70 text-slate-800 border-slate-200/80'
+          }">
+            <div class="flex items-center justify-between text-xs ${isNext ? 'text-gold-400' : 'text-slate-500'} font-semibold">
+              <span>${p.name}</span>
+              <i class="fa-solid ${p.icon}"></i>
+            </div>
+            <div class="text-xl font-extrabold font-mono mt-1 ${isNext ? 'text-white' : 'text-emerald-950'}">${p.time}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // === RENDER SECTIONS ===
+    function renderKajianGrid() {
+      const grid = document.getElementById('kajianGrid');
+      grid.innerHTML = kajianList
+        .map(
+          item => `
+        <div class="p-6 rounded-2xl bg-emerald-900/70 border border-emerald-700/60 hover:border-gold-400/60 transition flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-gold-400/15 text-gold-400 text-xs font-bold mb-3">${escapeHtml(item.hari)}</span>
+            <h3 class="text-lg font-extrabold text-white leading-snug">${escapeHtml(item.tema)}</h3>
+            <p class="text-xs text-emerald-200 mt-2"><i class="fa-regular fa-clock mr-1.5 text-gold-400"></i>${escapeHtml(item.waktu)}</p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-white/10 flex items-center gap-2.5 text-xs text-emerald-100 font-semibold">
+            <i class="fa-solid fa-user-tie text-gold-400"></i>
+            <span>${escapeHtml(item.pemateri)}</span>
+          </div>
+        </div>
+      `
+        )
+        .join('');
+    }
+
+    function formatIndoDate(dateStr) {
+      if (!dateStr) return '-';
+      const d = new Date(dateStr + 'T00:00:00');
+      if (isNaN(d)) return dateStr;
+      return d.toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
+    }
+
+    function renderNewsGrid() {
+      const keyword = (document.getElementById('newsSearchInput').value || '').toLowerCase();
+      const cat = document.getElementById('newsCategoryFilter').value;
+
+      const filtered = newsList.filter(item => {
+        const matchCat = cat === 'Semua' || item.category === cat;
+        const matchKey =
+          item.title.toLowerCase().includes(keyword) ||
+          item.content.toLowerCase().includes(keyword) ||
+          item.author.toLowerCase().includes(keyword);
+        return matchCat && matchKey;
+      });
+
+      const grid = document.getElementById('newsGrid');
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="col-span-full text-center py-12 bg-white rounded-2xl border border-slate-200 text-slate-500 text-sm">Belum ada berita atau kegiatan yang sesuai dengan pencarian.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered
+        .map(
+          item => `
+        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition flex flex-col justify-between group">
+          <div>
+            <div class="relative h-52 overflow-hidden bg-emerald-950">
+              <img src="${escapeHtml(item.image || 'masjid.jpeg')}" alt="${escapeHtml(item.title)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-emerald-950/85 text-gold-400 text-xs font-bold backdrop-blur-sm">${escapeHtml(item.category)}</span>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center justify-between gap-2 text-[11px] text-slate-500 font-semibold mb-2.5">
+                <span><i class="fa-regular fa-calendar mr-1 text-emerald-700"></i>${formatIndoDate(item.date)}</span>
+                <span class="truncate max-w-[160px]"><i class="fa-regular fa-user mr-1 text-emerald-700"></i>${escapeHtml(item.author)}</span>
+              </div>
+              <h3 class="text-lg font-extrabold text-emerald-950 leading-snug group-hover:text-emerald-700 transition">${escapeHtml(item.title)}</h3>
+              <p class="text-sm text-slate-600 mt-2.5 line-clamp-3 leading-relaxed">${escapeHtml(item.content)}</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button onclick="openNewsDetailModal('${item.id}')" class="inline-flex items-center gap-2 text-xs font-extrabold text-emerald-800 hover:text-gold-600 transition">
+              <span>Baca Selengkapnya</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+      `
+        )
+        .join('');
+    }
+
+    function renderKasDisplay() {
+      document.getElementById('displayKasOperasional').textContent = kasData.operasional;
+      document.getElementById('displayKasSosial').textContent = kasData.sosial;
+      document.getElementById('displayKasUpdateNote').textContent = kasData.note;
+    }
+
+    // === MODALS & ADMIN ===
+    function openNewsDetailModal(id) {
+      const item = newsList.find(n => n.id === id);
+      if (!item) return;
+      document.getElementById('detailImg').src = item.image || 'masjid.jpeg';
+      document.getElementById('detailCategory').textContent = item.category;
+      document.getElementById('detailDate').textContent = formatIndoDate(item.date);
+      document.getElementById('detailAuthor').textContent = item.author;
+      document.getElementById('detailTitle').textContent = item.title;
+      document.getElementById('detailContent').textContent = item.content;
+      document.getElementById('newsDetailModal').classList.remove('hidden');
+    }
+
+    function closeNewsDetailModal() {
+      document.getElementById('newsDetailModal').classList.add('hidden');
+    }
+
+    function handleAdminButtonClick() {
+      if (isAdminLoggedIn) {
+        openAdminPanel();
+      } else {
+        document.getElementById('adminLoginModal').classList.remove('hidden');
+      }
+    }
+
+    function closeLoginModal() {
+      document.getElementById('adminLoginModal').classList.add('hidden');
+      document.getElementById('loginErrorMsg').classList.add('hidden');
+    }
+
+    function submitAdminLogin(e) {
+      e.preventDefault();
+      const user = document.getElementById('loginUsername').value.trim();
+      const pass = document.getElementById('loginPassword').value.trim();
+      if (user === 'admin' && pass === 'dkmalmuhajirin') {
+        isAdminLoggedIn = true;
+        document.getElementById('adminBtnLabel').textContent = 'Panel Admin';
+        closeLoginModal();
+        openAdminPanel();
+        showToast('Selamat datang, Pengurus DKM!');
+      } else {
+        const err = document.getElementById('loginErrorMsg');
+        err.textContent = 'Username atau password salah.';
+        err.classList.remove('hidden');
+      }
+    }
+
+    function logoutAdmin() {
+      isAdminLoggedIn = false;
+      document.getElementById('adminBtnLabel').textContent = 'Login Admin';
+      closeAdminPanel();
+      showToast('Anda telah keluar dari Panel Admin.');
+    }
+
+    function openAdminPanel() {
+      renderAdminNewsList();
+      renderAdminKajianEditor();
+      document.getElementById('inputKasOperasional').value = kasData.operasional;
+      document.getElementById('inputKasSosial').value = kasData.sosial;
+      document.getElementById('inputKasNote').value = kasData.note;
+      if (!document.getElementById('newsDateInput').value) {
+        document.getElementById('newsDateInput').value = new Date().toISOString().slice(0, 10);
+      }
+      document.getElementById('adminPanelModal').classList.remove('hidden');
+    }
+
+    function closeAdminPanel() {
+      document.getElementById('adminPanelModal').classList.add('hidden');
+    }
+
+    function switchAdminTab(tab) {
+      ['Berita', 'Kajian', 'Kas'].forEach(t => {
+        const isCurrent = t.toLowerCase() === tab;
+        document.getElementById(`adminTab${t}`).classList.toggle('hidden', !isCurrent);
+        const btn = document.getElementById(`tabBtn${t}`);
+        btn.classList.toggle('border-emerald-800', isCurrent);
+        btn.classList.toggle('text-emerald-900', isCurrent);
+        btn.classList.toggle('border-transparent', !isCurrent);
+        btn.classList.toggle('text-slate-500', !isCurrent);
+      });
+    }
+
+    // === ADMIN CRUD: BERITA ===
+    function handleNewsImageUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        uploadedNewsImageBase64 = e.target.result;
+        showToast('Foto kegiatan siap disimpan.');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function saveNewsArticle(e) {
+      e.preventDefault();
+      const id = document.getElementById('editNewsId').value;
+      const title = document.getElementById('newsTitleInput').value.trim();
+      const category = document.getElementById('newsCategoryInput').value;
+      const date = document.getElementById('newsDateInput').value;
+      const author = document.getElementById('newsAuthorInput').value.trim();
+      const urlInput = document.getElementById('newsImageUrlInput').value.trim();
+      const content = document.getElementById('newsContentInput').value.trim();
+
+      const finalImage = uploadedNewsImageBase64 || urlInput || 'masjid.jpeg';
+
+      if (id) {
+        const idx = newsList.findIndex(n => n.id === id);
+        if (idx !== -1) {
+          newsList[idx] = { id, title, category, date, author, image: finalImage, content };
+        }
+        showToast('Berita berhasil diperbarui.');
+      } else {
+        newsList.unshift({
+          id: 'news-' + Date.now(),
+          title,
+          category,
+          date,
+          author,
+          image: finalImage,
+          content
+        });
+        showToast('Berita baru berhasil dipublikasikan.');
+      }
+
+      persistData();
+      resetNewsForm();
+      renderNewsGrid();
+      renderAdminNewsList();
+    }
+
+    function editNewsArticle(id) {
+      const item = newsList.find(n => n.id === id);
+      if (!item) return;
+      document.getElementById('editNewsId').value = item.id;
+      document.getElementById('newsTitleInput').value = item.title;
+      document.getElementById('newsCategoryInput').value = item.category;
+      document.getElementById('newsDateInput').value = item.date;
+      document.getElementById('newsAuthorInput').value = item.author;
+      document.getElementById('newsImageUrlInput').value = item.image;
+      document.getElementById('newsContentInput').value = item.content;
+      uploadedNewsImageBase64 = '';
+
+      document.getElementById('newsFormHeading').textContent = 'Edit Berita Kegiatan';
+      document.getElementById('btnCancelEditNews').classList.remove('hidden');
+    }
+
+    function deleteNewsArticle(id) {
+      if (!confirm('Hapus berita kegiatan ini?')) return;
+      newsList = newsList.filter(n => n.id !== id);
+      persistData();
+      renderNewsGrid();
+      renderAdminNewsList();
+      showToast('Berita berhasil dihapus.');
+    }
+
+    function resetNewsForm() {
+      document.getElementById('newsForm').reset();
+      document.getElementById('editNewsId').value = '';
+      document.getElementById('newsDateInput').value = new Date().toISOString().slice(0, 10);
+      uploadedNewsImageBase64 = '';
+      document.getElementById('newsFormHeading').textContent = 'Tambah Berita / Dokumentasi Kajian Baru';
+      document.getElementById('btnCancelEditNews').classList.add('hidden');
+    }
+
+    function renderAdminNewsList() {
+      const container = document.getElementById('adminNewsList');
+      container.innerHTML = newsList
+        .map(
+          item => `
+        <div class="p-3.5 rounded-xl bg-white border border-slate-200 flex items-center justify-between gap-4">
+          <div class="min-w-0">
+            <span class="text-[11px] font-bold text-emerald-700">${escapeHtml(item.category)} • ${formatIndoDate(item.date)}</span>
+            <h5 class="font-bold text-slate-900 text-sm truncate">${escapeHtml(item.title)}</h5>
+            <p class="text-xs text-slate-500">Penerbit: ${escapeHtml(item.author)}</p>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button onclick="editNewsArticle('${item.id}')" class="px-3 py-1.5 rounded-lg bg-amber-100 hover:bg-amber-200 text-amber-800 text-xs font-bold">Edit</button>
+            <button onclick="deleteNewsArticle('${item.id}')" class="px-3 py-1.5 rounded-lg bg-red-100 hover:bg-red-200 text-red-700 text-xs font-bold">Hapus</button>
+          </div>
+        </div>
+      `
+        )
+        .join('');
+    }
+
+    // === ADMIN CRUD: KAJIAN & KAS ===
+    function renderAdminKajianEditor() {
+      const container = document.getElementById('adminKajianEditor');
+      container.innerHTML = kajianList
+        .map(
+          (k, idx) => `
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2.5">
+          <p class="text-xs font-extrabold text-emerald-900">Slot Kajian #${idx + 1}</p>
+          <input type="text" id="kajianHari_${idx}" value="${escapeHtml(k.hari)}" placeholder="Hari" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs font-semibold" />
+          <input type="text" id="kajianWaktu_${idx}" value="${escapeHtml(k.waktu)}" placeholder="Waktu" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs" />
+          <input type="text" id="kajianTema_${idx}" value="${escapeHtml(k.tema)}" placeholder="Tema Kajian" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs font-bold" />
+          <input type="text" id="kajianPemateri_${idx}" value="${escapeHtml(k.pemateri)}" placeholder="Nama Pemateri" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs" />
+        </div>
+      `
+        )
+        .join('');
+    }
+
+    function saveKajianSchedule() {
+      kajianList = kajianList.map((_, idx) => ({
+        hari: document.getElementById(`kajianHari_${idx}`).value.trim(),
+        waktu: document.getElementById(`kajianWaktu_${idx}`).value.trim(),
+        tema: document.getElementById(`kajianTema_${idx}`).value.trim(),
+        pemateri: document.getElementById(`kajianPemateri_${idx}`).value.trim()
+      }));
+      persistData();
+      renderKajianGrid();
+      showToast('Jadwal kajian rutin berhasil diperbarui.');
+    }
+
+    function saveKasData() {
+      kasData = {
+        operasional: document.getElementById('inputKasOperasional').value.trim(),
+        sosial: document.getElementById('inputKasSosial').value.trim(),
+        note: document.getElementById('inputKasNote').value.trim()
+      };
+      persistData();
+      renderKasDisplay();
+      showToast('Laporan kas infaq berhasil diperbarui.');
+    }
+
+    // === HELPERS ===
+    function toggleMobileMenu() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    }
+
+    function copyRekening() {
+      const rek = document.getElementById('rekNumberText').textContent.replace(/\s+/g, '');
+      navigator.clipboard.writeText(rek);
+      showToast('Nomor rekening BSI berhasil disalin!');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toastNotification');
+      document.getElementById('toastText').textContent = msg;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3000);
+    }
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&')
+        .replace(/</g, '<')
+        .replace(/>/g, '>')
+        .replace(/"/g, '"')
+        .replace(/'/g, ''');
+    }
+
+    // === INITIALIZE APP ===
+    document.addEventListener('DOMContentLoaded', () => {
+      loadAllData();
+      updatePrayerClock();
+      setInterval(updatePrayerClock, 1000);
+      renderKajianGrid();
+      renderNewsGrid();
+      renderKasDisplay();
+    });
+  </script>
+</body>
+</html>
